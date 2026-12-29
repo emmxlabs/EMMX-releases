@@ -2,13 +2,13 @@
 
 EMMX is a desktop app for running your own team of AI agents.
 
-[![Latest release](https://img.shields.io/github/v/release/stringprash/XLabs-releases?label=release&color=10b981)](https://github.com/stringprash/XLabs-releases/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/emmxlabs/EMMX-releases?label=release&color=10b981)](https://github.com/emmxlabs/EMMX-releases/releases/latest)
 
 ## Download
 
 | Platform | Installer |
 |---|---|
-| Windows 10 / 11 (x64) | [EMMX-setup.exe](https://github.com/stringprash/XLabs-releases/releases/latest/download/EMMX-setup.exe) |
+| Windows 10 / 11 (x64) | [EMMX-setup.exe](https://github.com/emmxlabs/EMMX-releases/releases/latest/download/EMMX-setup.exe) |
 
 macOS and Linux builds are coming soon.
 
@@ -39,4 +39,4 @@ installs update to EMMX the same way; your chats and settings stay where they ar
 
 ## Release notes
 
-See [Releases](https://github.com/stringprash/XLabs-releases/releases).
+See [Releases](https://github.com/emmxlabs/EMMX-releases/releases).
