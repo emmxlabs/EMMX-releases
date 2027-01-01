@@ -51,6 +51,65 @@ Your **Chief of Staff** leads the team.
 - **Channels, triggers and routines.** Separate projects, schedules, webhooks and app events.
 - **Voice and computer control.** Call an agent, tell it what you need, and watch it work on your screen.
 
+## Platform architecture
+
+EEMX is a reference architecture for building a multi-agent AI platform: **one control layer to manage
+multiple AI agents and providers.** Its main engineering value is the combination of a unified agent
+harness, provider-specific drivers, computer execution environments, tool integrations and
+human-controlled permissions.
+
+```
+                 ┌──────────────────────────────────────────────┐
+  You  ───────►  │  EEMX control layer (Chief of Staff)          │
+  (approve /     │  orchestration · permissions · monitoring     │
+   deny)         └───────┬──────────────┬──────────────┬─────────┘
+                         │              │              │
+              ┌──────────▼───┐  ┌───────▼──────┐  ┌────▼───────────────┐
+              │ Agent harness│  │ Integrations │  │ Computers          │
+              │ + provider   │  │ MCP · ACP ·  │  │ files · apps ·     │
+              │   drivers    │  │ APIs · apps  │  │ browser · VM/cloud │
+              └──────┬───────┘  └──────────────┘  └────────────────────┘
+                     │
+        Claude Code · Codex · Gemini · Grok · Cursor · local models ...
+```
+
+### Core layers
+
+| # | Layer | What it does |
+|---|---|---|
+| 1 | **Unified agent orchestration** | Create agents, give each a role, model and workspace, and manage them from one place. |
+| 2 | **Autonomous task execution** | Assign work, delegate subtasks between agents, monitor progress and collect results. |
+| 3 | **Universal integration layer** | MCP, ACP, APIs and external application connectors. |
+| 4 | **Computer and environment control** | Give agents controlled access to files, applications and execution environments. |
+| 5 | **Governance and monitoring** | Permissions, execution history, audit logs and operational monitoring. |
+| 6 | **Agent execution** | Local CLI processes and provider engines run each agent's turns. |
+
+### What the system combines
+
+- Multi-agent management and orchestration
+- AI model and provider integration
+- Agent-to-agent task delegation
+- Computer and browser interaction
+- Tool and application connectivity
+- Human approval and permission management
+- Real-time execution monitoring
+- Persistent conversations and event records
+- Scheduled and event-driven automation
+
+The main value of EEMX is bringing multiple AI agents, models, tools and computer environments into one
+unified management platform.
+
+### What you can build on it
+
+EEMX can serve as a technical foundation for:
+
+- Agent-based operational workflows
+- AI-driven application management
+- Enterprise productivity automation
+- Multi-agent research and analysis
+- AI-powered software development
+- Autonomous business process automation
+
 ## Agent-to-Agent (A2A)
 
 EEMX speaks the open [A2A (Agent2Agent) protocol](https://a2a-protocol.org), so your Chief of Staff can
