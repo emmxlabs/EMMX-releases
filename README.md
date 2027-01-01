@@ -24,6 +24,7 @@ Your **Chief of Staff** leads the team.
 |---|---|---|
 | macOS, Apple silicon (M1 and later) | [Eemx-0.1.227-arm64.dmg](https://github.com/eemxlabs/eemx-desktop/releases/download/v0.1.227/Eemx-0.1.227-arm64.dmg) · [.zip](https://github.com/eemxlabs/eemx-desktop/releases/download/v0.1.227/Eemx-0.1.227-arm64.zip) | Available (v0.1.227) |
 | macOS, Intel (x64) | [Eemx-0.1.227-x64.dmg](https://github.com/eemxlabs/eemx-desktop/releases/download/v0.1.227/Eemx-0.1.227-x64.dmg) · [.zip](https://github.com/eemxlabs/eemx-desktop/releases/download/v0.1.227/Eemx-0.1.227-x64.zip) | Available (v0.1.227) |
+| Windows 10 / 11 (x64) | | Coming soon |
 | Linux (x64, AppImage) | | Coming soon |
 | iPhone / Android | Connects to your computer | Coming soon |
 
