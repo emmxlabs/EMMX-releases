@@ -8,7 +8,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/emmxlabs/EMMX-releases?label=release&color=10b981)](https://github.com/emmxlabs/EMMX-releases/releases/latest)
 
-[**Download for Windows**](https://github.com/emmxlabs/EMMX-releases/releases/latest/download/EEMX-setup.exe) &nbsp;·&nbsp; [All releases](https://github.com/emmxlabs/EMMX-releases/releases)
+[**Download for Windows**](https://github.com/emmxlabs/EMMX-releases/releases/latest/download/EEMX-setup.exe) &nbsp;·&nbsp; [**Download for macOS**](https://github.com/eemxlabs/eemx-desktop/releases/latest) &nbsp;·&nbsp; [All releases](https://github.com/emmxlabs/EMMX-releases/releases)
 
 </div>
 
@@ -22,16 +22,28 @@ Your **Chief of Staff** leads the team.
 
 | Platform | Installer | Status |
 |---|---|---|
-| Windows 10 / 11 (x64) | [EEMX-setup.exe](https://github.com/emmxlabs/EMMX-releases/releases/latest/download/EEMX-setup.exe) | Available |
-| macOS 13+ (Apple silicon) | | Coming soon |
+| Windows 10 / 11 (x64) | [EEMX-setup.exe](https://github.com/emmxlabs/EMMX-releases/releases/latest/download/EEMX-setup.exe) | Available (v0.1.7) |
+| macOS, Apple silicon (M1 and later) | [Eemx-0.1.227-arm64.dmg](https://github.com/eemxlabs/eemx-desktop/releases/download/v0.1.227/Eemx-0.1.227-arm64.dmg) · [.zip](https://github.com/eemxlabs/eemx-desktop/releases/download/v0.1.227/Eemx-0.1.227-arm64.zip) | Available (v0.1.227) |
+| macOS, Intel (x64) | [Eemx-0.1.227-x64.dmg](https://github.com/eemxlabs/eemx-desktop/releases/download/v0.1.227/Eemx-0.1.227-x64.dmg) · [.zip](https://github.com/eemxlabs/eemx-desktop/releases/download/v0.1.227/Eemx-0.1.227-x64.zip) | Available (v0.1.227) |
 | Linux (x64, AppImage) | | Coming soon |
 | iPhone / Android | Connects to your computer | Coming soon |
 
+macOS builds are published at [eemxlabs/eemx-desktop](https://github.com/eemxlabs/eemx-desktop/releases/latest).
+Not sure which Mac you have? Open the **Apple menu → About This Mac**: "Apple M1/M2/M3/M4" means Apple silicon, "Intel" means x64.
+
 ## Installation
+
+### Windows
 
 1. Download and run `EEMX-setup.exe`. It installs per user, in one click, with no administrator rights.
 2. If Windows SmartScreen shows "unknown publisher", select **More info → Run anyway**.
    The installer is not yet code-signed.
+
+### macOS
+
+1. Download the `.dmg` for your Mac, open it, and drag **Eemx** into **Applications**.
+2. The build is not yet signed. On first open, **right-click (or Control-click) the app and choose Open**,
+   then confirm **Open**. After that it opens normally.
 
 ## Features
 
@@ -165,12 +177,14 @@ of the other.
 
 ## Updates
 
-EEMX checks this repository for new versions and installs them automatically on restart. Existing EMMX and
-XLabs installs update to EEMX the same way; your chats and settings stay where they are.
+EEMX checks for new versions and installs them automatically on restart: Windows builds update from this
+repository, macOS builds from [eemxlabs/eemx-desktop](https://github.com/eemxlabs/eemx-desktop/releases).
+Existing EMMX and XLabs installs on Windows update to EEMX the same way; your chats and settings stay where
+they are.
 
 ## Release notes
 
-See [Releases](https://github.com/emmxlabs/EMMX-releases/releases).
+Windows: [emmxlabs/EMMX-releases](https://github.com/emmxlabs/EMMX-releases/releases) · macOS: [eemxlabs/eemx-desktop](https://github.com/eemxlabs/eemx-desktop/releases)
 
 ---
 
